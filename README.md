@@ -1,8 +1,8 @@
-# 🌱 Crop Disease Detection using AI
+# Crop Disease Detection using AI
 
 This project is an AI-powered web application that detects plant diseases from leaf images using a Convolutional Neural Network (CNN).
 
-## 🚀 Features
+## Features
 
 * Upload or capture leaf images
 * Predict disease with confidence score
@@ -11,7 +11,7 @@ This project is an AI-powered web application that detects plant diseases from l
 * PDF report download
 * Hindi & English support
 
-## 🧠 Tech Stack
+## Tech Stack
 
 * Python
 * TensorFlow / Keras
@@ -20,21 +20,18 @@ This project is an AI-powered web application that detects plant diseases from l
 * ReportLab
 * QR Code Library
 
-## 📦 How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📊 Dataset
+## Dataset
 
 PlantVillage Dataset
 
-## 🎯 Goal
+## Goal
 
 To help farmers detect plant diseases early and reduce crop loss using AI.
 
----
-
-Built for Hackathon 🚀
