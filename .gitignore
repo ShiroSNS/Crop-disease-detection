@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.h5
+dataset/
+*.json
+qr.png
+report.pdf
